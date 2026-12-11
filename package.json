@@ -1,0 +1,1 @@
+{"description":"One sentence in which an AI confesses what its warm welcome back really is","license":"MIT","main":"main.ts","name":"ai-confession-booth","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
