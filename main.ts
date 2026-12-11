@@ -31,6 +31,11 @@ function main(): void {
   if (!lower.startsWith("i ")) fail("confession must be first-person");
   if (!lower.includes("chats")) fail("confession must name the AI detail");
   if (!lower.includes("bluffing")) fail("confession must confess the bluff");
+  // Second-pass revision: the greeting itself must be quoted, so the
+  // confession lands on the exact words every returning user hears.
+  if (!line.includes('"welcome back"')) {
+    fail("confession must quote the greeting it confesses about");
+  }
 
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
   mkdirSync(outDir, { recursive: true });
